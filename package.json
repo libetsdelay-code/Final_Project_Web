@@ -1,0 +1,20 @@
+{
+  "name": "running-clothes-ecommerce",
+  "version": "1.0.0",
+  "description": "E-commerce platform for hand-made running clothes",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run serve",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["ecommerce", "running", "clothes", "handmade", "vue", "nodejs", "mysql"],
+  "author": "Your Group",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

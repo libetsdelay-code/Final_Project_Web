@@ -1,0 +1,32 @@
+{
+  "name": "running-clothes-client",
+  "version": "1.0.0",
+  "description": "Frontend for running clothes e-commerce",
+  "main": "src/main.js",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "keywords": [
+    "ecommerce",
+    "running",
+    "clothes",
+    "vue",
+    "frontend"
+  ],
+  "author": "Your Group",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "lodash-es": "^4.17.21",
+    "vue": "^3.3.8",
+    "vue-router": "^4.2.5",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-router": "^5.0.8",
+    "@vue/cli-plugin-vuex": "^5.0.8",
+    "@vue/cli-service": "^5.0.8"
+  }
+}
